@@ -18,10 +18,10 @@ This tutorial outlines the lifecycle of a ticket from intake to resolution withi
 
 <h2>Ticket Lifecycle Stages</h2>
 
-- Intake - Inception / creation of ticket on our Helpdesk site, or created via email.
-- Assignment and Communication - Ticket assigned and communication has been established between agent and end-user.
-- Working the Issue - Helpdesk Agent works and troublehsoots on issue.
-- Resolution - Ticket has been resolved and is acknowledged by Agent and end-users.
+- Intake - Inception/creation of ticket on our Helpdesk site, or created via email.
+- Assignment and Communication - Ticket assigned and communication has been established between the agent and the end-user.
+- Working the Issue - Helpdesk Agent works and troubleshoots the issue.
+- Resolution - Ticket has been resolved and is acknowledged by the Agent and end-users.
 
 <h2>Lifecycle Stages</h2>
 
@@ -44,7 +44,7 @@ Having OsTicket installed and gathering an understanding of OsTicket post-instal
 
 </p>
 <p>
-In this example, Frank (an end-user) is not able to access the Online Banking site on his end. He created a ticket entering his contact information, the relevant Help Topic, and the issue summary/ description.
+In this example, Frank (an end-user) is not able to access the Online Banking site on his end. He created a ticket, entered his contact information, the relevant Help Topic, and the issue summary/ description.
 </p>
 <br />
 
@@ -63,7 +63,7 @@ Here we are logged in the Agent Panel in OsTicket and observe Frank's ticket in 
 
 </p>
 <p>
-Clicking into Frank's ticket, we now have the ability as agent to set the Priority of the ticket, the Department, who this ticket is assigned to, the Help Topic, and the SLA.
+Clicking into Frank's ticket, we now have the ability as an agent to set the Priority of the ticket, the Department, who this ticket is assigned to, the Help Topic, and the SLA.
 </p>
 <br />
 
@@ -73,7 +73,7 @@ Clicking into Frank's ticket, we now have the ability as agent to set the Priori
 
 </p>
 <p>
-Here we assigned this ticket to Jane for high-priority inquiries. We also set the SLA to Sev-A indicating this ticket is of high priority, as it effects the team's access to the banking portal, making this fall under the Buisiness Critical Outage topic.
+Here we assigned this ticket to Jane for high-priority inquiries. We also set the SLA to Sev-A, indicating this ticket is of high priority, as it affects the team's access to the banking portal, making this fall under the Business Critical Outage topic.
 </p>
 <br />
 
@@ -82,7 +82,7 @@ Here we assigned this ticket to Jane for high-priority inquiries. We also set th
 
 </p>
 <p>
-Now that this ticket has been assigned to Jane, we can observe the communication between myself and the end-user. My comment is addressing his concern as an Admin, providing him with confirmation of an investigation into his inquiry. Additionally, we can see the steps taken to configure the ticket's SLA, priority, and who it is assigned to.
+Now that this ticket has been assigned to Jane, we can observe the communication between me and the end-user. My comment is addressing his concern as an Admin, providing him with confirmation of an investigation into his inquiry. Additionally, we can see the steps taken to configure the ticket's SLA, priority, and who it is assigned to.
 </p>
 <br />
 
